@@ -1,6 +1,6 @@
-## Routes
+## Frontend Routes
 
-Frontend Routes
+Routes
 * `/` - front page
 * `/signup` - signup form to create an account
 * `/login` - login form to login as existing user
@@ -14,9 +14,9 @@ Frontend Routes
 * `/upload` - upload a new track
 
 
-## API Endpoints
+## Backend Routes
 
-Backend Routes
+API Endpoints
 
 `Homepage`
 * `GET /` - Get homepage
