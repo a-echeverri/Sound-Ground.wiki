@@ -1,4 +1,4 @@
-# Routes
+## Routes
 
 Frontend Routes
 * `/` - front page
@@ -14,22 +14,23 @@ Frontend Routes
 * `/upload` - upload a new track
 
 
-# API Endpoints
+## API Endpoints
 
 Backend Routes
-# `Homepage`
+
+`Homepage`
 * `GET /` - Get homepage
 
-# `users`
+`users`
 * `GET /api/users` - Returns all users
 * `POST /api/users` - Signs up a new user. Redirects to homepage
 * `GET /api/users/:id` - gets single user information
 
-# `session`
+`session`
 * `POST /api/session` - Logs in a valid user
 * `DELETE /api/session` - Logs out a user
 
-# `songs`
+`songs`
 * `GET /api/songs` - Returns a list of songs for a user for their profile page 
 * `GET /api/songs/:id` - Returns the associated song page. If no page exist, redirects you back to `/songs`
 If you are logged in and the owner of this song you can EDIT or DESTROY the song
@@ -37,7 +38,7 @@ If you are logged in and the owner of this song you can EDIT or DESTROY the song
 * `POST /api/songs/edit/:id` - If you are the owner of the song you can edit the song information
 * `DELETE /api/songs/:id` - Deletes the song
 
-# `albums`
+`albums`
 * `GET `/api/albums` - Returns a list of albus for a user
 * `GET `/api/albums/:id` - Returns a specific album
 * `GET /albums/new` - Returns a new album form
