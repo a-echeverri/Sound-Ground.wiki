@@ -1,5 +1,3 @@
-![](https://github.com/a-echeverri/solo-project/blob/main/soundcloud.jpeg)
-
 ## `Users`
 | column name    | data type    | details               |
 |----------------|--------------|-----------------------|
@@ -46,3 +44,5 @@
 | updatedat   | timestamp | not null              |
 - `userId` references `Users.id`
 - `songId` references `Songs.id`
+
+![](https://github.com/a-echeverri/solo-project/blob/main/soundcloud.jpeg)
